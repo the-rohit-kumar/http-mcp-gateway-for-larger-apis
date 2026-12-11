@@ -1,0 +1,9 @@
+fastmcp
+httpx
+pydantic
+pydantic-settings
+python-dotenv
+pytest
+pytest-asyncio
+respx
+ruff

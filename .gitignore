@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated responses
+storage/responses/*
+!storage/responses/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+build/
+dist/
